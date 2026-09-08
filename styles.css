@@ -225,6 +225,11 @@ dd {
   max-width: 720px;
 }
 
+.projects-section .section-intro {
+  position: static;
+  max-width: 780px;
+}
+
 .timeline {
   display: grid;
   gap: 18px;
