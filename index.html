@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amirreza Behmanesh | Backend, AI and Data Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio and separated work and academic CV for Amirreza Behmanesh, focused on backend systems, production AI, computer vision, and data platforms."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top">Amirreza Behmanesh</a>
+        <div class="nav-links">
+          <a href="#work-resume">Work CV</a>
+          <a href="#academic-cv">Academic CV</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">Backend Systems | Production AI | Data Platforms</p>
+          <h1>Software engineer building reliable backend, AI, and data systems.</h1>
+          <p class="lead">
+            I design, implement, test, and operate production Python/FastAPI services,
+            MongoDB and PostgreSQL data layers, Dockerized deployments, computer vision
+            pipelines, and analytics infrastructure.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#work-resume">View work CV</a>
+            <a class="button" href="assets/resumes/amirreza-behmanesh-work-resume.pdf">Download work resume</a>
+            <a class="button" href="assets/resumes/amirreza-behmanesh-academic-cv.pdf">Download academic CV</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Profile summary">
+          <dl>
+            <div>
+              <dt>Location</dt>
+              <dd>Tehran, Iran</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Backend engineering, AI systems, data engineering</dd>
+            </div>
+            <div>
+              <dt>Primary stack</dt>
+              <dd>Python, FastAPI, MongoDB, PostgreSQL, Docker, Airflow, dbt</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section split" id="work-resume">
+        <div class="section-intro">
+          <p class="eyebrow">Work CV</p>
+          <h2>Production engineering experience</h2>
+          <p>
+            This section is focused on industry work: backend systems, service reliability,
+            data platforms, and production AI. Research work is intentionally separated below.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="entry">
+            <div class="entry-meta">
+              <h3>Compision</h3>
+              <p>Co-Founder / Senior Software Engineer</p>
+              <span>July 2022 - March 2026</span>
+            </div>
+            <ul>
+              <li>Designed and maintained CountHub backend services for CCTV analytics, including REST API contracts, request validation, camera and location domain models, video upload/download workflows, and reporting endpoints.</li>
+              <li>Implemented MongoDB/GridFS persistence layers for footage and counting results, including DAO/service separation, unprocessed-file selection, pagination, interval queries, and stale chunk cleanup.</li>
+              <li>Built backend security middleware with bcrypt-hashed API keys, SYSTEM-ID validation, sanitized request logging, and reusable FastAPI dependency authorization.</li>
+              <li>Owned Docker Compose deployment and operations for FastAPI/MongoDB services with health checks, persistent volumes, scheduled backups, retention, restart policies, and recovery procedures.</li>
+              <li>Optimized production workloads across video processing, MongoDB queries, FFmpeg compression, queue retries, and corrupted-media recovery.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-meta">
+              <h3>Compision, Client: ANA Retail / AX2012 BI Infrastructure</h3>
+              <p>Data Engineer</p>
+            </div>
+            <ul>
+              <li>Engineered retail BI pipelines using Meltano, dbt, Airflow, PostgreSQL, and Metabase across sales, inventory, and customer-traffic domains.</li>
+              <li>Built incremental and full-refresh AX2012 models with late-arrival handling, reconciliation, targeted indexes, and bounded rebuild windows.</li>
+              <li>Hardened offline ETL deployments and Airflow operations with local plugins, locked dependencies, containerized runtimes, backups, and recovery procedures.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-meta">
+              <h3>AppTeams</h3>
+              <p>Software Developer</p>
+              <span>June 2020 - September 2023</span>
+            </div>
+            <ul>
+              <li>Built Python Telegram bots serving 30,000+ monthly active users based on company database reporting.</li>
+              <li>Optimized game services, reducing MiniSudoku generation from about 30 to 5 seconds and multiplayer event latency from about 3 seconds to under 100 ms.</li>
+              <li>Designed and implemented bot flows, backend integrations, game logic, and operational fixes for production users.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-intro compact">
+          <p class="eyebrow">Skills</p>
+          <h2>Engineering toolkit</h2>
+        </div>
+        <div class="skill-grid">
+          <article>
+            <h3>Backend and Infrastructure</h3>
+            <p>Python, FastAPI, REST APIs, WebSockets, MongoDB, GridFS, PostgreSQL, RabbitMQ, Docker, Linux, Gunicorn, Uvicorn.</p>
+          </article>
+          <article>
+            <h3>Data Engineering</h3>
+            <p>Meltano, dbt, Airflow, Metabase, ETL/ELT, dimensional modeling, incremental pipelines, reconciliation, SQL.</p>
+          </article>
+          <article>
+            <h3>AI and Computer Vision</h3>
+            <p>PyTorch, OpenCV, YOLOv8, Deep SORT, ONNX Runtime, TensorRT/CUDA, INT8 inference, model optimization.</p>
+          </article>
+          <article>
+            <h3>Frontend and Delivery</h3>
+            <p>Angular, TypeScript, responsive interfaces, API integration, Prometheus, Grafana, unit testing, Git, Agile/Scrum.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-intro">
+          <p class="eyebrow">Selected work</p>
+          <h2>Portfolio projects</h2>
+          <p>
+            A focused set of production, freelance, and academic projects that show backend
+            ownership, data work, AI systems, and frontend delivery.
+          </p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="tag">Production AI / Backend</span>
+            <h3>CountHub CCTV Analytics Platform</h3>
+            <p>
+              Computer vision and backend platform for counting people from CCTV footage using
+              YOLOv8, Deep SORT, FastAPI, MongoDB/GridFS, FFmpeg, queues, Docker, and operational recovery flows.
+            </p>
+          </article>
+          <article class="project-card">
+            <span class="tag">Data Engineering</span>
+            <h3>ANA Retail BI Infrastructure</h3>
+            <p>
+              Retail data platform with Meltano, dbt, Airflow, PostgreSQL, and Metabase for
+              sales, inventory, traffic, incremental rebuilds, reconciliation, and offline deployment hardening.
+            </p>
+          </article>
+          <article class="project-card">
+            <span class="tag">Freelance Angular</span>
+            <h3>Publisher Platform Frontend</h3>
+            <p>
+              Angular 18 publishing platform with role-specific dashboards for authors, experts,
+              and managers, article lifecycle workflows, authentication, notifications, and file APIs.
+            </p>
+            <a href="https://github.com/amirrezabsh/Publisher-Front-End">View repository</a>
+          </article>
+          <article class="project-card">
+            <span class="tag">University Freelance</span>
+            <h3>AUT GameCraft Event Platform</h3>
+            <p>
+              Angular Material event platform for Amirkabir University GameCraft with public
+              schedules, authenticated dashboards, role-aware navigation, Jalali dates, registration, and enrollment APIs.
+            </p>
+            <a href="https://github.com/AUTGamecraft/GC-Front/tree/amirreza">View amirreza branch</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split academic" id="academic-cv">
+        <div class="section-intro">
+          <p class="eyebrow">Academic CV</p>
+          <h2>Research and education</h2>
+          <p>
+            Academic and research history is separated from the work CV so recruiters can focus
+            on engineering experience while academic reviewers can still see the research profile.
+          </p>
+          <a class="button" href="assets/resumes/amirreza-behmanesh-academic-cv.pdf">Download academic CV</a>
+        </div>
+        <div class="timeline">
+          <article class="entry">
+            <div class="entry-meta">
+              <h3>INSERM U1093 CAPS - Universite de Bourgogne</h3>
+              <p>Research Assistant</p>
+              <span>September 2024 - November 2024</span>
+            </div>
+            <ul>
+              <li>Built AI models to analyze motor skill acquisition across 9 subjects and 20 training sessions using graphomotor-task data.</li>
+              <li>Developed an optimization-based classification approach for modeling subject learning-process patterns in offline experiments.</li>
+              <li>Produced research articles from the project outcomes and presented the work at the International Conference for Artificial Intelligence.</li>
+            </ul>
+          </article>
+          <article class="entry">
+            <div class="entry-meta">
+              <h3>Education</h3>
+              <p>Software engineering and computer science foundation</p>
+            </div>
+            <ul>
+              <li>Bachelor-level computer engineering education with continued applied work in backend systems, data platforms, AI, and software delivery.</li>
+              <li>Academic interests include machine learning, computer vision, behavioral modeling, optimization, and data-driven systems.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Open to backend, AI, and data engineering roles.</h2>
+        </div>
+        <ul class="contact-list">
+          <li><a href="mailto:amirrezabsh79@gmail.com">amirrezabsh79@gmail.com</a></li>
+          <li><a href="tel:+989912766792">+98 991 276 6792</a></li>
+          <li><a href="https://github.com/amirrezabsh">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/amirrezabsh">LinkedIn</a></li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
