@@ -230,6 +230,10 @@ dd {
   max-width: 780px;
 }
 
+.project-card[id] {
+  scroll-margin-top: 104px;
+}
+
 .timeline {
   display: grid;
   gap: 18px;
@@ -386,6 +390,10 @@ li + li {
 }
 
 @media (max-width: 640px) {
+  .project-card[id] {
+    scroll-margin-top: 145px;
+  }
+
   .nav {
     align-items: flex-start;
     flex-direction: column;
